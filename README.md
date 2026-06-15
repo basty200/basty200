@@ -73,7 +73,7 @@
   <a href="https://www.linkedin.com/in/bastian-isaias-soto-gonz%C3%A1lez-2395202a5/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:TU_EMAIL">
+  <a href="mailto:isaias.soto2004@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
