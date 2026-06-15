@@ -1,9 +1,6 @@
 <h1 align="center">Hola, soy Basty 👋</h1>
 <h3 align="center">Estudiante de Ciencia de Datos · Duoc UC · Santiago, Chile 🇨🇱</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3949AB&center=true&vCenter=true&width=500&lines=Data+Science+%7C+Machine+Learning;Azure+%7C+Python+%7C+SQL;Aprendiendo+cada+día+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
 
 ---
 
@@ -70,10 +67,10 @@
 ## 📫 Contacto
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/bastian-isaias-soto-gonz%C3%A1lez-2395202a5/">
+  <a href="https://www.linkedin.com/in/bastian-isaias-soto-gonz%C3%A1lez-2395202a5/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:isaias.soto2004@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=isaias.soto2004@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
